@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: rgb(132, 183, 250);
+
+}
+h1{
+    text-align: center;
+    padding: 10 px;
+}
+ul{
+    list-style: none;
+    text-align: center;
+    background-color: rgba(0,0,0,0.4);
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+    transition: 0.1s;
+}
+li{
+    display: inline-block;
+    padding: 5px 20px;
+}
+a:hover{
+    color: red;
+    transition: 0.1s;
+}
+main{
+    text-align: center;
+    height: 100vh;
+}
+.box{
+    display: inline-block;
+    width: 200px;
+    background-color: aqua;
+    margin: 10px;
+}
+h2{
+    padding: 10px;
+}
+.photo>img{
+    width: 100%;
+}
+.title{
+    padding: 10px 5px;
+}
+footer{
+    background-color: rgb(132, 183, 250);
+    padding: 30px;
+    font-size: 20;
+    text-align: center;
+
+}
